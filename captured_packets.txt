@@ -1,0 +1,9 @@
+Packet Number : 1
+Time          : 2026-12-20 14:02:13
+Source IP     : 127.0.0.1
+Source Port   : 37195
+Destination IP: 127.0.0.1
+Destination Port: 9999
+Protocol      : UDP
+Packet Size   : 31 bytes
+----------------------------------------

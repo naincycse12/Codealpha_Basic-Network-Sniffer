@@ -1,0 +1,2 @@
+# No external Python packages required.
+# Uses Python's built-in socket and datetime modules.
